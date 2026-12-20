@@ -20,14 +20,25 @@ from polling2 import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("", views.home ),
-    path("<x>", views.dy),
-    path("user/<x>/", views.dy),
+    # path("", views.home ),
+    # path("<x>", views.dy),
+    # path("user/<x>/", views.dy),
 
 
-    path("box/", views.box),
-    path("box1/", views.box1),
-    path("box2/", views.box2),
-    path("box3/", views.box3),
+    # path("box/", views.box),
+    # path("box1/", views.box1),
+    # path("box2/", views.box2),
+    # path("box3/", views.box3),
+
+
+
+    path ("", views.home),
+    path ("about/", views.about),
+    path ("profile/<username>/", views.profile),
+    path ("<mob>/profile/", views.mobile),
+    path ("<name>/<age>/<city>/", views.info)
+
+
+    
 
 ]
